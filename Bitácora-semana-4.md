@@ -17,3 +17,4 @@ Para evitar que las líneas de la calle que superasen el reconocimiento de color
 
 ## Resultados obtenidos
 ![](https://github.com/PuntitOwO/capacitaciones_2020/blob/master/cap3/reconocimiento_patuno.jpg)
+Sí, el pato es aterrador sin pico ni ojos, estamos de acuerdo en eso :laughing: 
